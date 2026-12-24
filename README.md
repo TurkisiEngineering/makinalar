@@ -11,7 +11,7 @@
 
 ## Döner tablalı şişe dolum ve kapak kapatma makinası
 
-[![Çalışan makina: şişeler doluyor, kapaklarını alıyor ve kapakları sıkılıyor](dolum-kapatma-makinasi/gorseller/calisan-makina-720.gif)](dolum-kapatma-makinasi/README.md)
+<a href="dolum-kapatma-makinasi/README.md"><img src="dolum-kapatma-makinasi/gorseller/calisan-makina-720.gif" width="100%" alt="Çalışan makina: şişeler doluyor, kapaklarını alıyor ve kapakları sıkılıyor"></a>
 
 Şişe banttan girer, dolar, kapağını alır, kapağı sıkılır ve banda döner. Bu yol boyunca **hiç durmaz**.
 
@@ -32,7 +32,7 @@
 
 ### Sekiz ana grup
 
-Resme tıklayınca o grubun SolidWorks dosyaları açılır.
+Resme tıklayınca o grubun klasörü açılır.
 
 <table>
   <tr>
@@ -49,7 +49,7 @@ Resme tıklayınca o grubun SolidWorks dosyaları açılır.
   </tr>
 </table>
 
-**[▶ Makinanın sayfasını aç](dolum-kapatma-makinasi/README.md)** · [SolidWorks dosyaları](dolum-kapatma-makinasi/cizimler) · [Malzeme listesi](dolum-kapatma-makinasi/cizimler/Malzeme%20Listesi/Malzeme%20Listesi.xlsx) · [Video](dolum-kapatma-makinasi/gorseller/calisan-makina.mp4)
+**[Makinanın sayfasını aç](dolum-kapatma-makinasi/README.md)** · [SolidWorks dosyaları](dolum-kapatma-makinasi/cizimler) · [Malzeme listesi](dolum-kapatma-makinasi/cizimler/Malzeme%20Listesi/Malzeme%20Listesi.xlsx) · [Video](dolum-kapatma-makinasi/gorseller/calisan-makina.mp4)
 
 ## Bütün makinalar
 
@@ -65,7 +65,7 @@ Yeşil **Code** düğmesinden **Download ZIP** seçin ya da:
 git clone https://github.com/TurkisiEngineering/makinalar.git
 ```
 
-Klasör düzenini ve dosya adlarını değiştirmeyin, montajlar parçalarını bu düzenle bulur. Dosyalar SolidWorks 2024 ya da daha yeni bir sürüm ister.
+Klasör düzenini ve dosya adlarını değiştirmeyin, montajlar parçalarını bu düzenle bulur. Dosyalar SolidWorks 2024 ya da daha yeni bir sürüm ister. İndirme yaklaşık 220 MB'tır.
 
 ## Klasör düzeni
 

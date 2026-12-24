@@ -2,24 +2,21 @@
 
 [← Bütün makinalar](../README.md)
 
-![Çalışan makina](gorseller/calisan-makina-720.gif)
+<img src="gorseller/calisan-makina-720.gif" width="100%" alt="Çalışan makina">
 
-Saatte 7200 şişe hedefiyle tasarlanmış, sürekli döner bir makina. 24 dolum istasyonu ve 8 kapatma başlığı var. Bütün imalat parçaları ve montajlar SolidWorks 2024 dosyası olarak bu klasörde.
+Saatte 7200 şişe hedefiyle tasarlanmış, sürekli döner bir makina. 24 dolum istasyonu ve 8 kapatma başlığı var. Bütün imalat parçaları ve montajlar SolidWorks 2024 dosyası olarak bu klasörde. **Deneme tasarımıdır, imalata hazır değildir** ([ayrıntı](#not)).
 
-[Yolculuk](#şişenin-yolculuğu) · [Özellikler](#özellikler) · [Gruplar](#gruplar) · [Patlatılmış görünüş](#patlatılmış-görünüş) · [Denetim](#bağımsız-denetim-ne-buldu) · [Dosyalar](#dosyalar) · [Nasıl açılır](#nasıl-açılır)
+[Yolculuk](#şişenin-yolculuğu) · [Özellikler](#özellikler) · [Gruplar](#gruplar) · [Patlatılmış görünüş](#patlatılmış-görünüş) · [Denetim](#bağımsız-denetim-ne-buldu) · [Dosyalar](#dosyalar) · [Nasıl açılır](#nasıl-açılır) · [Nasıl yapıldı](#nasıl-yapıldı)
 
 ## Şişenin yolculuğu
 
-```mermaid
-flowchart LR
-    A[Bant] --> B[Helezon] --> C[Giriş yıldızı] --> D["Dolum karuseli<br>24 istasyon"] --> E["Aktarma yıldızı<br>kapağını alır"] --> F["Kapatma karuseli<br>8 başlık"] --> G[Çıkış yıldızı] --> H[Bant]
-```
+Bant → helezon → giriş yıldızı → **dolum karuseli** → aktarma yıldızı → **kapatma karuseli** → çıkış yıldızı → bant
 
 **1. Giriş.** Helezon, sırada bekleyen şişeleri birbirinden ayırır ve giriş yıldızının yuvalarına verir.
 
 ![Helezon ve giriş yıldızı](gorseller/yakin-giris.jpg)
 
-**2. Dolum.** Şişe karuselle birlikte döner. Üstündeki piston, makarası sabit kamın üstünde ilerledikçe iner ve ürünü şişeye basar.
+**2. Dolum.** Şişe karuselle birlikte döner. Üstündeki pistonun makarası sabit bir kamın kanalında gider; piston iner ve ürünü şişeye basar. Öndeki çapraz parça kapak oluğudur.
 
 ![Dolum karuseli](gorseller/yakin-dolum.jpg)
 
@@ -44,7 +41,7 @@ flowchart LR
 | Şişe | 250 ml, Ø60 × 150 mm (varsayım) |
 | Kapak | Ø28 vidalı, dış ölçü Ø31 × 18 mm (varsayım) |
 | Dolum | 24 istasyon, sabit kamdan sürülen Ø63 piston |
-| Hazne | 56 litre, halka biçiminde |
+| Hazne | Çalışma seviyesinde yaklaşık 55 litre, halka biçiminde |
 | Kapatma | 8 başlık, manyetik tork kavraması, 1,6 Nm |
 | Ana tahrik | 0,75 kW motor-redüktör, dişli ve triger kayış |
 | Dış ölçü | 3414 × 2220 × 1934 mm (modelde, kapılar kapalı) |
@@ -63,24 +60,24 @@ flowchart LR
 
 ## Gruplar
 
-Resme tıklayınca grubun dosyaları açılır.
+Her grup makinadan ayrı gösterildi, bu yüzden bazı parçalar havada durur. Resme tıklayınca grubun klasörü açılır.
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%"><a href="cizimler/01%20-%20%C5%9Ease%20Grubu"><img src="gorseller/grup-01-sase.jpg" width="400" alt="Şase"></a><br><b>Şase</b><br><sub>Makinayı taşıyan gövde. Bütün mil ve kolonlar 25 mm kalınlığındaki tek bir plakaya bağlanır.</sub></td>
-    <td align="center" valign="top" width="50%"><a href="cizimler/02%20-%20Dolum%20Karuseli"><img src="gorseller/grup-02-dolum-karuseli.jpg" width="400" alt="Dolum karuseli"></a><br><b>Dolum karuseli</b><br><sub>24 piston, sabit bir kamın üstünde yuvarlanan makaralarla iner ve kalkar. Şişe gelmezse ürün hazneye geri döner.</sub></td>
+    <td align="center" valign="top" width="50%"><a href="cizimler/01%20-%20%C5%9Ease%20Grubu"><img src="gorseller/grup-01-sase.jpg" width="400" alt="Şase"></a><br><b>Şase</b><br><sub>Makinayı taşıyan gövde. İki karusel ve üç yıldız, 25 mm kalınlığındaki tek bir plakaya bağlanır.</sub></td>
+    <td align="center" valign="top" width="50%"><a href="cizimler/02%20-%20Dolum%20Karuseli"><img src="gorseller/grup-02-dolum-karuseli.jpg" width="400" alt="Dolum karuseli"></a><br><b>Dolum karuseli</b><br><sub>24 piston, sabit bir kamın kanalında giden makaralarla iner ve kalkar. Şişe gelmezse ürün hazneye geri döner.</sub></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="50%"><a href="cizimler/03%20-%20Kapatma%20Karuseli"><img src="gorseller/grup-03-kapatma-karuseli.jpg" width="400" alt="Kapatma karuseli"></a><br><b>Kapatma karuseli</b><br><sub>8 başlık şişeyle birlikte dönerken kapağı sıkar. Torku manyetik kavrama sınırlar, şişeyi makas kıskaç tutar.</sub></td>
-    <td align="center" valign="top" width="50%"><a href="cizimler/04%20-%20Kapak%20Besleme%20Grubu"><img src="gorseller/grup-04-kapak-besleme.jpg" width="400" alt="Kapak besleme"></a><br><b>Kapak besleme</b><br><sub>Kapaklar besleyiciden oluğa iner. Şişe aktarma yıldızında geçerken kapağını ağızdan kendisi alır.</sub></td>
+    <td align="center" valign="top" width="50%"><a href="cizimler/04%20-%20Kapak%20Besleme%20Grubu"><img src="gorseller/grup-04-kapak-besleme.jpg" width="400" alt="Kapak besleme"></a><br><b>Kapak besleme</b><br><sub>Kapaklar besleyiciden oluğa iner. Şişe, oluğun ucunun altından geçerken kapağını kendisi alır.</sub></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="50%"><a href="cizimler/05%20-%20%C5%9Ei%C5%9Fe%20Aktarma%20ve%20Helezon"><img src="gorseller/grup-05-sise-aktarma.jpg" width="400" alt="Şişe aktarma"></a><br><b>Şişe aktarma</b><br><sub>Helezon sıradaki şişeleri aralar, üç yıldız onları karusellerden geçirip banda geri verir.</sub></td>
-    <td align="center" valign="top" width="50%"><a href="cizimler/06%20-%20Konvey%C3%B6r%20Grubu"><img src="gorseller/grup-06-konveyor.jpg" width="400" alt="Konveyör"></a><br><b>Konveyör</b><br><sub>Şişeleri getirip götüren bant. Çıkışta kapaksız ya da eğik kapaklı şişeyi ayıran kapak da burada.</sub></td>
+    <td align="center" valign="top" width="50%"><a href="cizimler/06%20-%20Konvey%C3%B6r%20Grubu"><img src="gorseller/grup-06-konveyor.jpg" width="400" alt="Konveyör"></a><br><b>Konveyör</b><br><sub>Şişeleri getirip götüren bant. Çıkıştaki yönlendirici, kapaksız ya da eğik kapaklı şişeyi banttan ayırır; öndeki kutu bu şişeler içindir.</sub></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="50%"><a href="cizimler/07%20-%20Ana%20Tahrik%20Grubu"><img src="gorseller/grup-07-ana-tahrik.jpg" width="400" alt="Ana tahrik"></a><br><b>Ana tahrik</b><br><sub>Tek motor karuselleri dişlilerle, giriş ve çıkış yıldızlarını triger kayışlarla döndürür. Elle çevirme kolu vardır.</sub></td>
-    <td align="center" valign="top" width="50%"><a href="cizimler/08%20-%20Koruma%20Kabini"><img src="gorseller/grup-08-koruma-kabini.jpg" width="400" alt="Koruma kabini"></a><br><b>Koruma kabini</b><br><sub>Paslanmaz çerçeve, saydam polikarbonat panolar ve dört kapı. Kolun ucunda ekran kutusu bulunur.</sub></td>
+    <td align="center" valign="top" width="50%"><a href="cizimler/08%20-%20Koruma%20Kabini"><img src="gorseller/grup-08-koruma-kabini.jpg" width="400" alt="Koruma kabini"></a><br><b>Koruma kabini</b><br><sub>Paslanmaz çerçeve, saydam polikarbonat panolar ve dört kapı. Sağ öndeki eğik oluk, ayrılan hatalı şişeleri kapalı kutuya indirir.</sub></td>
   </tr>
 </table>
 
@@ -101,7 +98,7 @@ Grup montajlarında ilişki hatası ve açıklanamayan çakışma yoktu. Modelle
 | Kapatma karuseli, sıkma halkası | Halkanın dişleri kapağa değmiyor | Diş uçları Ø31,4 yerine Ø30,4 |
 | Dolum karuseli, tetik pimi | Dönen kapak, duran pime 0,34 mm yaklaşıyor | Boşluk 1,84 mm |
 | Ana tahrik, redüktör mili | Mili aşağı doğru tutan yüzey yok | Segman, cıvata ve pul |
-| Ana tahrik, ana kavrama | Kavrama altta boşta, düşerse tahrik kesilir | İki göbekte setskur |
+| Ana tahrik, ana kavrama | Kavrama altta boşta, düşerse tahrik kesilir | Millere düz freze; setskurlu göbek, kavramanın sipariş şartı |
 | Şase, pano kutusu | Kutu yerindeyken somunlara el girmiyor | Kaynak somunu |
 | Kabin, hatalı şişe oluğu | Oluk, muhafazası ve kapısı hiçbir yere bağlı değil | Kulak, konsol ve menteşe |
 
@@ -128,17 +125,17 @@ Parçalar iç içe girmediği için bu hataları çakışma taraması göstermez
 
 ## Nasıl açılır?
 
-1. Depoyu indirin. Klasör düzenini ve dosya adlarını değiştirmeyin, montajlar parçaları bu düzenle bulur.
+1. Depoyu indirin (yaklaşık 220 MB). Klasör düzenini ve dosya adlarını değiştirmeyin, montajlar parçaları bu düzenle bulur.
 2. SolidWorks 2024 ya da daha yeni bir sürümle `cizimler/00 - Ana Montaj/261224-008 Dolum ve Kapatma Makinası.SLDASM` dosyasını açın.
 
 Ana montajın iki konfigürasyonu var: `Çalışma` sabittir. `Serbest` konumunda karuseller, yıldızlar ve helezon elle döndürülebilir; birbirlerini çevirmezler.
 
 ## Nasıl yapıldı?
 
-3B modelleri yapay zekâ asistanı Claude, SolidWorks'ün programlama arayüzü (COM API) üzerinden betiklerle yaptı. İstekleri ve ana kararları [Ahmet Talha Olmuştur](https://github.com/Olmustur) verdi. Görseller aynı modelden Blender'da üretildi. Animasyonda ve yakın çekimlerde, içi görünsün diye koruma kabini gizlendi. Renkler temsilidir; şişe ve kapaklar yalnız görsellerde var.
+3B modelleri yapay zekâ asistanı Claude, SolidWorks'ün programlama arayüzü (COM API) üzerinden betiklerle yaptı. İstekleri ve ana kararları [Ahmet Talha Olmuştur](https://github.com/Olmustur) verdi. Görseller aynı modelden Blender'da üretildi. Animasyonda ve yakın çekimlerde, içi görünsün diye koruma kabini, kapak besleyicisi ve kapatma karuselinin üst kapağı gizlendi. Renkler temsilidir; şişe ve kapaklar yalnız görsellerde var.
 
 ## Not
 
 Bu bir deneme tasarımıdır, imalata hazır değildir. Şişe ve kapak ölçüleri varsayımdır, bazı hazır ürünler seçilmemiştir ve risk değerlendirmesi yapılmamıştır. Teknik resim yoktur.
 
-Kablo, hortum, conta, kapı switchleri, ekran, butonlar, ikaz lambası, ayar ayakları, ürün giriş vanası ve pano içi elemanlar montajda yer almaz. Tam döküm malzeme listesinin "Modelde" sütunundadır.
+Kablo, hortum, kapı ve kapak contaları, kapı switchleri, ekran, butonlar, ikaz lambası, gövdenin ayar ayakları, ürün giriş vanası ve pano içi elemanlar montajda yer almaz. Ayar ayakları olmadığı için gövde resimlerde yerden biraz yukarıda görünür. Tam döküm malzeme listesinin "Modelde" sütunundadır.
